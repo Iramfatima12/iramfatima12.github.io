@@ -172,7 +172,7 @@ footer p{font-size:0.78rem;color:var(--muted)}
     <div class="pypi-badge">📦 pip install modelscout-ai &nbsp;·&nbsp; Published on PyPI</div>
     <div class="hero-ctas">
       <a href="#projects" class="btn btn-primary">View projects →</a>
-      <a href="https://www.linkedin.com/in/eram-fatima-155655260" target="_blank" class="btn btn-ghost">LinkedIn</a>
+      <a href="https://www.linkedin.com/in/iram-fatima-155655260" target="_blank" class="btn btn-ghost">LinkedIn</a>
       <a href="https://github.com/Iramfatima12" target="_blank" class="btn btn-ghost">GitHub</a>
       <a href="mailto:iramfatima749@gmail.com" class="btn btn-ghost">Email me</a>
     </div>
@@ -180,7 +180,7 @@ footer p{font-size:0.78rem;color:var(--muted)}
 
   <div class="stats-bar">
     <div class="stat-item">
-      <div class="stat-num">10<span>+</span></div>
+      <div class="stat-num">15<span>+</span></div>
       <div class="stat-label">Projects shipped</div>
     </div>
     <div class="stat-item">
@@ -230,6 +230,103 @@ footer p{font-size:0.78rem;color:var(--muted)}
         <div class="project-footer">
           <a href="https://pypi.org/project/modelscout-ai" target="_blank" class="project-link">PyPI →</a>
           <a href="https://github.com/Iramfatima12/ModelScout" target="_blank" class="project-link github">GitHub</a>
+        </div>
+      </div>
+
+      <!-- AI SALES ASSISTANT -->
+      <div class="project-card card-amber">
+        <span class="project-tag tag-amber">Voice AI · Offline / Edge RAG</span>
+        <h3 class="project-title">AI Sales Assistant</h3>
+        <p class="project-desc">Fully offline voice-to-voice assistant that answers product questions straight from a company's Excel catalog — no internet, no cloud API cost, runs on CPU-only 8GB RAM hardware. Retrieval-grounded with a strict no-hallucination policy: if it isn't confident, it says so instead of guessing. Knowledge base refreshes from the UI with zero downtime.</p>
+        <div class="project-accuracy">▲ 100% offline · CPU-only, 8GB RAM · Refuses to hallucinate</div>
+        <div class="project-stack">
+          <span class="stack-tag">faster-whisper</span>
+          <span class="stack-tag">Silero VAD</span>
+          <span class="stack-tag">FAISS</span>
+          <span class="stack-tag">Qwen2.5-3B (llama.cpp)</span>
+          <span class="stack-tag">Piper TTS</span>
+          <span class="stack-tag">LangGraph</span>
+          <span class="stack-tag">PyQt5</span>
+        </div>
+        <div class="project-footer">
+          <a href="https://github.com/Iramfatima12/ai-sales-assistant" target="_blank" class="project-link github">GitHub</a>
+        </div>
+      </div>
+
+      <!-- AI RECEPTIONIST AGENT -->
+      <div class="project-card card-coral">
+        <span class="project-tag tag-coral">Voice AI · Real-time Agent</span>
+        <h3 class="project-title">AI Receptionist Agent</h3>
+        <p class="project-desc">Real-time conversational voice agent that confirms and reschedules appointments over natural speech — reads and writes a live Google Calendar, logs every outcome to HubSpot CRM, and clarifies ambiguous details (like a time with no AM/PM) instead of guessing. Every call transcript is indexed with hybrid search, so "what did the customer say?" comes back with a cited call ID and date.</p>
+        <div class="project-accuracy">▲ Live calendar + CRM integration · Cited call verification</div>
+        <div class="project-stack">
+          <span class="stack-tag">LiveKit Agents</span>
+          <span class="stack-tag">Deepgram</span>
+          <span class="stack-tag">Groq LLM</span>
+          <span class="stack-tag">ElevenLabs</span>
+          <span class="stack-tag">Google Calendar API</span>
+          <span class="stack-tag">HubSpot CRM</span>
+          <span class="stack-tag">Qdrant + BM25 (RRF)</span>
+        </div>
+        <div class="project-footer">
+          <a href="https://github.com/Iramfatima12/ai-receptionist-agent" target="_blank" class="project-link github">GitHub</a>
+        </div>
+      </div>
+
+      <!-- AI CONTRACT ANALYST -->
+      <div class="project-card card-blue">
+        <span class="project-tag tag-blue">LLM · Legal RAG · Hybrid Search</span>
+        <h3 class="project-title">AI Contract Analyst</h3>
+        <p class="project-desc">Multi-document RAG system for legal contracts, tested on 510 real SEC-filed agreements from the CUAD dataset. Combines BM25 keyword search with vector search via Reciprocal Rank Fusion, keeps conversation memory across follow-up questions, and cites every answer back to the exact source document.</p>
+        <div class="project-accuracy">▲ 510 real legal contracts · Hybrid BM25 + vector search · Cited answers</div>
+        <div class="project-stack">
+          <span class="stack-tag">LlamaIndex</span>
+          <span class="stack-tag">ChromaDB</span>
+          <span class="stack-tag">OpenAI Embeddings</span>
+          <span class="stack-tag">Groq LLaMA 3.3-70b</span>
+          <span class="stack-tag">FastAPI</span>
+          <span class="stack-tag">React + Tailwind</span>
+        </div>
+        <div class="project-footer">
+          <a href="https://github.com/Iramfatima12/ai-contract-analyst" target="_blank" class="project-link github">GitHub</a>
+        </div>
+      </div>
+
+      <!-- RAG DOCUMENT Q&A SYSTEM -->
+      <div class="project-card card-green">
+        <span class="project-tag tag-green">LLM · RAG · Production System</span>
+        <h3 class="project-title">RAG Document Q&A System</h3>
+        <p class="project-desc">Production-grade multi-tenant RAG system — upload PDF, DOCX, or TXT and ask natural-language questions, with every answer cited by document name and page number. Hybrid BM25 + semantic search feeds a cross-encoder reranker for higher precision, ingestion runs async via Celery, and repeat queries return instantly from a Redis cache.</p>
+        <div class="project-accuracy">▲ Hybrid search + reranking · JWT multi-tenant auth · Async ingestion</div>
+        <div class="project-stack">
+          <span class="stack-tag">FastAPI</span>
+          <span class="stack-tag">Qdrant</span>
+          <span class="stack-tag">BAAI/bge-m3</span>
+          <span class="stack-tag">bge-reranker-v2-m3</span>
+          <span class="stack-tag">Celery + Redis</span>
+          <span class="stack-tag">Groq LLaMA 3.3-70b</span>
+        </div>
+        <div class="project-footer">
+          <a href="https://github.com/Iramfatima12" target="_blank" class="project-link github">GitHub</a>
+        </div>
+      </div>
+
+      <!-- HVAC VOICE AGENT -->
+      <div class="project-card card-purple">
+        <span class="project-tag tag-purple">Voice AI · Business Automation</span>
+        <h3 class="project-title">HVAC Voice Agent</h3>
+        <p class="project-desc">Inbound AI voice agent that handles an HVAC business's full customer call flow — answers FAQs, collects customer details, checks real-time technician availability, books the appointment, and emails a confirmation, with zero manual staff intervention. A live dashboard gives staff visibility into every call and booking.</p>
+        <div class="project-accuracy">▲ 24/7 inbound calls · Live availability + booking · Zero manual intervention</div>
+        <div class="project-stack">
+          <span class="stack-tag">Vapi</span>
+          <span class="stack-tag">GPT-4o mini</span>
+          <span class="stack-tag">FastAPI</span>
+          <span class="stack-tag">Supabase / PostgreSQL</span>
+          <span class="stack-tag">Resend</span>
+          <span class="stack-tag">React</span>
+        </div>
+        <div class="project-footer">
+          <a href="https://github.com/Iramfatima12" target="_blank" class="project-link github">GitHub</a>
         </div>
       </div>
 
@@ -453,12 +550,27 @@ footer p{font-size:0.78rem;color:var(--muted)}
           <span class="tech-pill highlight">LlamaIndex</span>
           <span class="tech-pill highlight">RAG Pipelines</span>
           <span class="tech-pill">LangChain</span>
+          <span class="tech-pill">LangGraph</span>
           <span class="tech-pill">HuggingFace</span>
           <span class="tech-pill">Vector Embeddings</span>
           <span class="tech-pill">Sentence-Transformers</span>
           <span class="tech-pill">DistilBERT</span>
           <span class="tech-pill">SetFit</span>
           <span class="tech-pill">TabPFN</span>
+        </div>
+      </div>
+
+      <div class="tech-group">
+        <div class="tech-group-icon">🎙️</div>
+        <div class="tech-group-title">Voice / Realtime AI</div>
+        <div class="tech-pills">
+          <span class="tech-pill highlight">LiveKit Agents</span>
+          <span class="tech-pill highlight">Deepgram</span>
+          <span class="tech-pill highlight">ElevenLabs</span>
+          <span class="tech-pill">faster-whisper</span>
+          <span class="tech-pill">Piper TTS</span>
+          <span class="tech-pill">Silero VAD</span>
+          <span class="tech-pill">llama.cpp</span>
         </div>
       </div>
 
@@ -486,6 +598,8 @@ footer p{font-size:0.78rem;color:var(--muted)}
           <span class="tech-pill">MySQL</span>
           <span class="tech-pill">MQTT</span>
           <span class="tech-pill">REST APIs</span>
+          <span class="tech-pill">ChromaDB</span>
+          <span class="tech-pill">Qdrant</span>
           <span class="tech-pill">Git</span>
           <span class="tech-pill">GitHub</span>
           <span class="tech-pill">Python</span>
