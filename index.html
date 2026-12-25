@@ -1,403 +1,731 @@
-<!doctype html>
-<html lang="en" data-theme="ember" class="motion-ready">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="dark light">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Iram Fatima | AI Automation Engineer: Voice AI, RAG and workflow automation</title>
   <meta name="description" content="Remote AI automation engineer in Lahore building voice agents, cited document Q&amp;A (RAG) and workflow automation for businesses worldwide.">
   <link rel="canonical" href="https://iramfatima12.github.io/">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  <!-- Open Graph / Social Sharing -->
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Iram Fatima">
+  <meta property="og:title" content="Iram Fatima | AI Automation Engineer: Voice AI, RAG and workflow automation">
+  <meta property="og:description" content="Remote AI automation engineer in Lahore building voice agents, cited document Q&amp;A (RAG) and workflow automation for businesses worldwide.">
   <meta property="og:url" content="https://iramfatima12.github.io/">
-  <meta property="og:title" content="Iram Fatima | AI Automation Engineer">
-  <meta property="og:description" content="Voice agents, cited document Q&amp;A and workflow automation for businesses worldwide.">
-  <meta property="og:image:type" content="image/png">
-  <meta property="og:image:alt" content="Iram Fatima, AI Automation Engineer. Voice AI, document Q&amp;A and workflow automation.">
-  <meta name="twitter:image:alt" content="Iram Fatima, AI Automation Engineer. Voice AI, document Q&amp;A and workflow automation.">
-  <meta property="og:image" content="https://iramfatima12.github.io/og.png">
+  <meta property="og:image" content="https://iramfatima12.github.io/assets/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Iram Fatima — AI Automation Engineer building voice agents, cited RAG systems, and AI workflows">
+
+  <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Iram Fatima | AI Automation Engineer">
-  <meta name="twitter:description" content="Voice agents, cited document Q&amp;A and workflow automation for businesses worldwide.">
-  <meta name="twitter:image" content="https://iramfatima12.github.io/og.png">
+  <meta name="twitter:title" content="Iram Fatima | AI Automation Engineer: Voice AI, RAG and workflow automation">
+  <meta name="twitter:description" content="Remote AI automation engineer in Lahore building voice agents, cited document Q&amp;A (RAG) and workflow automation for businesses worldwide.">
+  <meta name="twitter:image" content="https://iramfatima12.github.io/assets/og.png">
+
+  <!-- Fonts (Google Fonts only) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@500;700&amp;display=swap">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@500;700&amp;display=swap"></noscript>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="styles.css">
+
+  <noscript>
+    <style>
+      .reveal { opacity: 1 !important; transform: none !important; }
+      .header-inner { flex-wrap: wrap; padding-block: 12px; }
+      .site-nav { display: block !important; position: static !important; width: 100%; background: transparent !important; border-bottom: none !important; padding: 12px 0 0 !important; }
+      .nav-menu { flex-direction: row !important; flex-wrap: wrap; gap: 12px 20px !important; }
+      .nav-toggle { display: none !important; }
+    </style>
+  </noscript>
+
   <script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"Person","name":"Iram Fatima","jobTitle":"AI Automation Engineer","url":"https://iramfatima12.github.io/","address":{"@type":"PostalAddress","addressLocality":"Lahore","addressCountry":"PK"},"sameAs":["https://www.linkedin.com/in/iram-fatima-155655260","https://github.com/Iramfatima12"]}
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Iram Fatima",
+    "jobTitle": "AI Automation Engineer",
+    "url": "https://iramfatima12.github.io/",
+    "email": "mailto:iramfatima749@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Lahore",
+      "addressCountry": "Pakistan"
+    },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "University of Engineering and Technology, Lahore"
+    },
+    "sameAs": [
+      "https://www.linkedin.com/in/iram-fatima-155655260",
+      "https://github.com/Iramfatima12",
+      "https://pypi.org/project/modelscout-ai"
+    ]
+  }
   </script>
-  <script src="site.js" defer></script>
 </head>
-<body id="top">
-  <a class="skip-link" href="#main">Skip to content</a>
-  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><defs><symbol id="i-mark" viewBox="0 0 24 24"><path d="M3 13h3l2-7 3 13 3-16 3 14 2-7 1 3h2"/></symbol>
-<symbol id="i-play" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7z"/></symbol>
-<symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></symbol>
-<symbol id="i-network" viewBox="0 0 24 24"><circle cx="5" cy="12" r="2.5"/><circle cx="18" cy="5" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="m7.2 11 8.4-4.6M7.2 13l8.4 4.6"/></symbol>
-<symbol id="i-phone" viewBox="0 0 24 24"><path d="M7 3H4.5A1.5 1.5 0 0 0 3 4.5C3 13.6 10.4 21 19.5 21a1.5 1.5 0 0 0 1.5-1.5V17l-5-2-1.8 2c-3.6-1.5-5.7-3.7-7.2-7.2L9 8z"/></symbol>
-<symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h5M14 3l5 5v3m-5-8v5h5M8 9h3M8 13h3"/><circle cx="16" cy="16" r="3.8"/><path d="m19 19 3 3"/></symbol>
-<symbol id="i-terminal" viewBox="0 0 24 24"><path d="m4 7 5 5-5 5m8 0h8"/></symbol>
-<symbol id="i-cube" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 5v10M7.5 4.5l9 5"/></symbol>
-<symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 10 5-10 5L2 8zm-9 10 9 4.5 9-4.5M3 17.5l9 4.5 9-4.5"/></symbol>
-<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></symbol>
-<symbol id="i-pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.4"/></symbol>
-<symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
-<symbol id="i-mic" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="13" rx="4"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4m-4 0h8"/></symbol>
-<symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4.5" ry="9"/><path d="M3 12h18"/></symbol>
-<symbol id="i-github" viewBox="0 0 24 24"><path d="M8 21v-3c-3 .7-4-.7-5-2m13 5v-4a3 3 0 0 0-.8-2.2c2.8-.3 4.8-1.4 4.8-5.1a4.1 4.1 0 0 0-1.1-2.9c.3-.8.3-2-.2-3.1-1.4 0-3 1-3.8 1.6a13 13 0 0 0-6.2 0C7.9 4.7 6.3 3.7 5 3.7c-.5 1.1-.6 2.3-.2 3.1a4.1 4.1 0 0 0-1.1 2.9c0 3.7 2 4.8 4.8 5.1A3 3 0 0 0 8 17"/></symbol>
-<symbol id="i-linkedin" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7.5 10v7m0-10v.1M11.5 17v-7m0 3a2.6 2.6 0 0 1 5.2 0v4"/></symbol>
-<symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M7 3v4m10-4v4m-8 8 2 2 4-4"/></symbol><symbol id="section-wave" viewBox="0 0 1440 24" preserveAspectRatio="none"><path d="M2 11.4v1.3 M6 11.1v1.9 M10 10.9v2.2 M14 11.3v1.4 M18 11.3v1.5 M22 10.9v2.2 M26 11.1v1.8 M30 11.4v1.3 M34 11.0v2.0 M38 10.9v2.2 M42 11.3v1.4 M46 11.2v1.6 M50 10.9v2.3 M54 11.1v1.7 M58 11.4v1.3 M62 11.0v2.0 M66 11.0v2.1 M70 11.3v1.3 M74 11.2v1.7 M78 10.9v2.3 M82 11.2v1.6 M86 11.3v1.3 M90 10.9v2.1 M94 11.0v2.0 M98 11.4v1.3 M102 11.1v1.7 M106 10.9v2.3 M110 11.2v1.6 M114 11.3v1.4 M118 10.9v2.2 M122 11.0v2.0 M126 11.4v1.3 M130 11.1v1.8 M134 10.9v2.2 M138 11.3v1.5 M142 11.3v1.5 M146 10.9v2.3 M150 11.0v1.9 M154 11.4v1.3 M158 11.0v2.0 M162 10.8v2.3 M166 11.3v1.5 M170 11.2v1.6 M174 10.8v2.5 M178 11.0v1.9 M182 11.3v1.4 M186 10.8v2.3 M190 10.7v2.6 M194 11.2v1.5 M198 11.0v1.9 M202 10.5v3.1 M206 10.9v2.2 M210 11.2v1.6 M214 10.4v3.2 M218 10.3v3.4 M222 11.1v1.8 M226 10.6v2.8 M230 9.7v4.6 M234 10.6v2.9 M238 10.9v2.2 M242 9.5v5.1 M246 9.5v5.0 M250 10.9v2.2 M254 9.7v4.5 M258 8.4v7.2 M262 10.1v3.9 M266 10.3v3.3 M270 7.9v8.3 M274 8.5v7.1 M278 10.5v2.9 M282 8.4v7.3 M286 6.7v10.5 M290 9.6v4.8 M294 9.5v5.0 M298 6.1v11.9 M302 7.6v8.8 M306 10.2v3.6 M310 7.0v10.1 M314 5.6v12.8 M318 9.5v5.0 M322 8.7v6.5 M326 5.0v14.0 M330 7.5v8.9 M334 10.0v4.0 M338 6.3v11.5 M342 5.7v12.5 M346 9.8v4.5 M350 8.5v7.1 M354 5.4v13.2 M358 8.3v7.3 M362 10.1v3.9 M366 6.8v10.5 M370 7.0v9.9 M374 10.3v3.5 M378 8.8v6.3 M382 7.0v10.1 M386 9.5v5.0 M390 10.3v3.3 M394 8.1v7.9 M398 8.7v6.5 M402 10.8v2.5 M406 9.6v4.8 M410 8.7v6.6 M414 10.4v3.1 M418 10.7v2.6 M422 9.4v5.2 M426 10.0v3.9 M430 11.1v1.8 M434 10.3v3.4 M438 10.0v4.0 M442 11.0v2.0 M446 11.0v2.0 M450 10.3v3.4 M454 10.7v2.5 M458 11.3v1.5 M462 10.7v2.5 M466 10.6v2.8 M470 11.2v1.5 M474 11.1v1.8 M478 10.7v2.6 M482 11.0v1.9 M486 11.3v1.4 M490 10.9v2.2 M494 10.9v2.3 M498 11.3v1.4 M502 11.2v1.7 M506 10.8v2.3 M510 11.2v1.7 M514 11.3v1.3 M518 10.9v2.1 M522 11.0v2.1 M526 11.3v1.3 M530 11.1v1.7 M534 10.9v2.3 M538 11.2v1.6 M542 11.3v1.4 M546 10.9v2.2 M550 11.0v2.0 M554 11.4v1.3 M558 11.1v1.8 M562 10.9v2.2 M566 11.3v1.5 M570 11.3v1.4 M574 10.9v2.2 M578 11.1v1.9 M582 11.4v1.3 M586 11.1v1.9 M590 10.9v2.2 M594 11.3v1.4 M598 11.3v1.5 M602 10.9v2.2 M606 11.1v1.8 M610 11.4v1.3 M614 11.0v2.0 M618 10.9v2.2 M622 11.3v1.4 M626 11.2v1.6 M630 10.9v2.3 M634 11.1v1.7 M638 11.3v1.3 M642 11.0v2.0 M646 11.0v2.1 M650 11.3v1.3 M654 11.2v1.7 M658 10.9v2.3 M662 11.2v1.6 M666 11.3v1.3 M670 10.9v2.1 M674 11.0v2.0 M678 11.4v1.3 M682 11.1v1.7 M686 10.9v2.2 M690 11.2v1.5 M694 11.3v1.4 M698 10.9v2.2 M702 11.0v1.9 M706 11.4v1.3 M710 11.1v1.8 M714 10.9v2.2 M718 11.3v1.5 M722 11.3v1.4 M726 10.9v2.2 M730 11.1v1.9 M734 11.4v1.3 M738 11.0v1.9 M742 10.9v2.2 M746 11.3v1.4 M750 11.2v1.5 M754 10.9v2.2 M758 11.1v1.8 M762 11.4v1.3 M766 11.0v2.0 M770 10.9v2.1 M774 11.3v1.4 M778 11.2v1.6 M782 10.9v2.3 M786 11.1v1.7 M790 11.3v1.3 M794 10.9v2.1 M798 10.9v2.2 M802 11.3v1.3 M806 11.1v1.8 M810 10.7v2.5 M814 11.1v1.8 M818 11.2v1.5 M822 10.5v3.0 M826 10.4v3.1 M830 11.1v1.7 M834 10.3v3.5 M838 9.0v6.0 M842 10.2v3.6 M846 10.3v3.5 M850 7.1v9.9 M854 7.4v9.3 M858 10.1v3.8 M862 6.5v11.1 M866 3.5v17.0 M870 8.3v7.5 M874 8.0v7.9 M878 3.0v18.0 M882 5.1v13.8 M886 9.5v5.0 M890 5.0v14.0 M894 3.9v16.2 M898 9.2v5.6 M902 8.7v6.6 M906 5.7v12.5 M910 8.4v7.1 M914 10.5v3.0 M918 8.3v7.3 M922 8.3v7.3 M926 10.6v2.8 M930 10.0v4.0 M934 8.5v6.9 M938 9.9v4.1 M942 10.8v2.5 M946 9.0v6.1 M950 9.0v6.1 M954 10.7v2.5 M958 9.7v4.5 M962 8.3v7.5 M966 10.0v4.1 M970 10.5v2.9 M974 8.4v7.2 M978 8.8v6.4 M982 10.7v2.6 M986 9.3v5.4 M990 8.0v8.0 M994 10.1v3.9 M998 10.3v3.4 M1002 8.1v7.7 M1006 9.0v6.0 M1010 10.8v2.5 M1014 9.1v5.7 M1018 8.3v7.5 M1022 10.3v3.3 M1026 10.3v3.5 M1030 8.4v7.1 M1034 9.5v5.0 M1038 10.9v2.3 M1042 9.3v5.3 M1046 9.0v6.1 M1050 10.7v2.6 M1054 10.4v3.2 M1058 9.1v5.8 M1062 10.2v3.7 M1066 11.0v2.0 M1070 9.8v4.4 M1074 9.8v4.5 M1078 11.0v2.0 M1082 10.6v2.8 M1086 9.8v4.4 M1090 10.7v2.6 M1094 11.1v1.8 M1098 10.3v3.5 M1102 10.4v3.2 M1106 11.2v1.6 M1110 10.8v2.4 M1114 10.4v3.3 M1118 11.0v2.0 M1122 11.2v1.6 M1126 10.6v2.8 M1130 10.8v2.4 M1134 11.3v1.4 M1138 10.9v2.1 M1142 10.7v2.6 M1146 11.2v1.6 M1150 11.2v1.5 M1154 10.8v2.5 M1158 11.0v2.0 M1162 11.3v1.3 M1166 11.0v2.0 M1170 10.8v2.3 M1174 11.3v1.5 M1178 11.2v1.5 M1182 10.8v2.3 M1186 11.1v1.8 M1190 11.4v1.3 M1194 11.0v2.0 M1198 10.9v2.2 M1202 11.3v1.4 M1206 11.2v1.6 M1210 10.9v2.3 M1214 11.1v1.7 M1218 11.3v1.3 M1222 11.0v2.1 M1226 11.0v2.1 M1230 11.3v1.3 M1234 11.2v1.7 M1238 10.9v2.3 M1242 11.2v1.6 M1246 11.3v1.3 M1250 10.9v2.1 M1254 11.0v2.0 M1258 11.4v1.3 M1262 11.1v1.7 M1266 10.9v2.3 M1270 11.2v1.5 M1274 11.3v1.4 M1278 10.9v2.2 M1282 11.0v1.9 M1286 11.4v1.3 M1290 11.1v1.8 M1294 10.9v2.2 M1298 11.3v1.5 M1302 11.3v1.4 M1306 10.9v2.2 M1310 11.1v1.9 M1314 11.4v1.3 M1318 11.0v1.9 M1322 10.9v2.2 M1326 11.3v1.4 M1330 11.2v1.5 M1334 10.9v2.2 M1338 11.1v1.8 M1342 11.4v1.3 M1346 11.0v2.0 M1350 10.9v2.1 M1354 11.3v1.4 M1358 11.2v1.6 M1362 10.9v2.3 M1366 11.2v1.7 M1370 11.3v1.3 M1374 11.0v2.1 M1378 11.0v2.1 M1382 11.3v1.3 M1386 11.2v1.7 M1390 10.9v2.3 M1394 11.2v1.6 M1398 11.3v1.4 M1402 10.9v2.1 M1406 11.0v2.0 M1410 11.4v1.3 M1414 11.1v1.8 M1418 10.9v2.2 M1422 11.2v1.5 M1426 11.3v1.4 M1430 10.9v2.2 M1434 11.0v1.9 M1438 11.4v1.3" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.6"/></symbol></defs></svg>
+<body>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
   <header class="site-header">
-    <div class="scroll-progress" aria-hidden="true"><div class="progress-fill"></div></div>
     <div class="container header-inner">
-      <a class="brand" href="#top"><span class="brand-mark"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-mark"></use></svg></span>Iram Fatima</a>
-      <button id="menu-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation" hidden><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-menu"></use></svg></button>
-      <nav id="site-nav" aria-label="Main navigation">
-        <a href="#projects">Work</a><a href="#services">Services</a><a href="#process">Process</a><a href="#about">About</a><a href="#contact">Contact</a>
+      <a href="#top" class="brand">Iram Fatima</a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav id="primary-nav" class="site-nav" aria-label="Primary navigation">
+        <ul class="nav-menu">
+          <li><a href="#work">Work</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li class="nav-cta-item">
+            <a href="mailto:iramfatima749@gmail.com?subject=Project%20inquiry" class="btn btn-primary btn-sm">Hire me</a>
+          </li>
+        </ul>
       </nav>
-      <a class="button primary hire" href="mailto:iramfatima749@gmail.com?subject=Project%20inquiry">Hire me <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-mail"></use></svg><svg class="icon action-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
     </div>
   </header>
-  <main id="main" tabindex="-1">
-    <section class="hero" aria-labelledby="intro-title">
-      <div class="container">
-        <div class="hero-grid">
-          <div class="intro">
-            <p class="eyebrow"><span class="availability-dot" aria-hidden="true"></span>AI Automation Engineer · Lahore, Pakistan · Available for remote contracts</p>
-            <h1 id="intro-title"><span class="hero-word" style="--word:0">I</span> <span class="hero-word" style="--word:1">automate</span> <span class="hero-word" style="--word:2">your</span> <span class="hero-word" style="--word:3">team’s</span> <span class="headline-emphasis"><span class="hero-word" style="--word:4">routine</span> <span class="hero-word" style="--word:5">work</span></span> <span class="hero-word" style="--word:6">with</span> <span class="hero-word" style="--word:7">AI,</span> <span class="hero-word" style="--word:8">from</span> <span class="hero-word" style="--word:9">calls</span> <span class="hero-word" style="--word:10">and</span> <span class="hero-word" style="--word:11">chats</span> <span class="hero-word" style="--word:12">to</span> <span class="hero-word" style="--word:13">document</span> <span class="hero-word" style="--word:14">searches</span> <span class="hero-word" style="--word:15">and</span> <span class="hero-word" style="--word:16">CRM</span> <span class="hero-word" style="--word:17">updates.</span></h1>
-            <p class="hero-lede">Appointment-booking phone agents, cited Q&amp;A over your documents, and workflows that connect to your calendar, CRM and database. Built end to end: model, backend, dashboard.</p>
-            <div class="actions"><a href="#projects" class="button primary"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-play"></use></svg> See live demos<svg class="icon action-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a><a href="mailto:iramfatima749@gmail.com" class="button secondary"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-mail"></use></svg> Email me</a></div>
-            <div class="social"><a href="https://www.linkedin.com/in/iram-fatima-155655260"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-linkedin"></use></svg> LinkedIn</a><a href="https://github.com/Iramfatima12"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-github"></use></svg> GitHub</a><a class="install" href="https://pypi.org/project/modelscout-ai"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-terminal"></use></svg> <code>pip install modelscout-ai</code></a></div>
+
+  <main id="main-content">
+    <!-- 1. HERO -->
+    <section id="top" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">AI Automation Engineer &middot; Lahore, Pakistan &middot; Available for remote contracts</p>
+          <h1>I build voice agents and document-search AI that handle real business work.</h1>
+          <p class="hero-sub">Appointment-booking phone agents, cited Q&amp;A over your documents, and workflows that connect to your calendar, CRM and database. Built end to end: model, backend, dashboard.</p>
+
+          <div class="hero-actions">
+            <a href="#work" class="btn btn-primary">See live demos</a>
+            <a href="mailto:iramfatima749@gmail.com?subject=Project%20inquiry" class="btn btn-secondary">Email me</a>
           </div>
-          <figure class="hero-demo">
-            <figcaption class="instrument-head"><span class="signal-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-mark"></use></svg></span><strong>AI Receptionist Agent</strong><span class="type-label">Voice AI</span></figcaption>
-            <div class="media-slot hero-slot" data-demo="receptionist" data-video="demo-receptionist.mp4" data-hero>
-              <div class="media-fallback signal-field">
-                <div class="signal-example" data-loop data-label="Illustrative example" hidden>
-                  <div class="wave-bars" aria-hidden="true"><i style="--height:21%;--duration:900ms;--delay:-0ms"></i><i style="--height:29%;--duration:1151ms;--delay:-419ms"></i><i style="--height:33%;--duration:1402ms;--delay:-838ms"></i><i style="--height:32%;--duration:952ms;--delay:-1257ms"></i><i style="--height:38%;--duration:1203ms;--delay:-76ms"></i><i style="--height:43%;--duration:1454ms;--delay:-495ms"></i><i style="--height:33%;--duration:1004ms;--delay:-914ms"></i><i style="--height:31%;--duration:1255ms;--delay:-1333ms"></i><i style="--height:56%;--duration:1506ms;--delay:-152ms"></i><i style="--height:79%;--duration:1056ms;--delay:-571ms"></i><i style="--height:68%;--duration:1307ms;--delay:-990ms"></i><i style="--height:55%;--duration:1558ms;--delay:-1409ms"></i><i style="--height:66%;--duration:1108ms;--delay:-228ms"></i><i style="--height:67%;--duration:1359ms;--delay:-647ms"></i><i style="--height:42%;--duration:909ms;--delay:-1066ms"></i><i style="--height:42%;--duration:1160ms;--delay:-1485ms"></i><i style="--height:83%;--duration:1411ms;--delay:-304ms"></i><i style="--height:105%;--duration:961ms;--delay:-723ms"></i><i style="--height:81%;--duration:1212ms;--delay:-1142ms"></i><i style="--height:65%;--duration:1463ms;--delay:-1561ms"></i><i style="--height:77%;--duration:1013ms;--delay:-380ms"></i><i style="--height:70%;--duration:1264ms;--delay:-799ms"></i><i style="--height:41%;--duration:1515ms;--delay:-1218ms"></i><i style="--height:47%;--duration:1065ms;--delay:-37ms"></i><i style="--height:87%;--duration:1316ms;--delay:-456ms"></i><i style="--height:97%;--duration:1567ms;--delay:-875ms"></i><i style="--height:69%;--duration:1117ms;--delay:-1294ms"></i><i style="--height:58%;--duration:1368ms;--delay:-113ms"></i><i style="--height:66%;--duration:918ms;--delay:-532ms"></i><i style="--height:54%;--duration:1169ms;--delay:-951ms"></i><i style="--height:32%;--duration:1420ms;--delay:-1370ms"></i><i style="--height:40%;--duration:970ms;--delay:-189ms"></i><i style="--height:62%;--duration:1221ms;--delay:-608ms"></i><i style="--height:60%;--duration:1472ms;--delay:-1027ms"></i><i style="--height:42%;--duration:1022ms;--delay:-1446ms"></i><i style="--height:36%;--duration:1273ms;--delay:-265ms"></i><i style="--height:35%;--duration:1524ms;--delay:-684ms"></i><i style="--height:27%;--duration:1074ms;--delay:-1103ms"></i><i style="--height:21%;--duration:1325ms;--delay:-1522ms"></i><i style="--height:21%;--duration:1576ms;--delay:-341ms"></i></div>
-                  <div class="call-example" data-first="Caller: Can you move my appointment to 3?&#10;Agent: Is that 3 AM or 3 PM?" data-second="Caller: 3 PM.&#10;Agent: Done. Calendar and CRM updated." data-example="Caller: Can you move my appointment to 3?&#10;Agent: Is that 3 AM or 3 PM?"></div>
-                </div>
-                <svg viewBox="0 0 396 185" class="signal" aria-hidden="true" focusable="false">
-                  <defs>
-                    <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M18 0H0V18" fill="none" stroke="currentColor" opacity=".22" stroke-width=".7"/></pattern>
-                  </defs>
-                  <rect width="396" height="185" fill="url(#grid)"/>
-                  <g fill="none" stroke="currentColor"><path d="M0 91h396" opacity=".4" stroke-dasharray="2 4"/>
-                  <path d="M8 18V8h10m360 0h10v10M8 167v10h10m360 0h10v-10" opacity=".65"/>
-                  <g stroke-linecap="round" stroke-width="2.3"><path d="M26 89v4 M30 88.5v5 M34 88.5v5 M38 88v6 M42 87v8 M46 88v6 M50 85.5v11 M54 86.5v9 M58 85v12 M62 82.5v17 M66 84.5v13 M70 77.5v27 M74 81v20 M78 77v28 M82 72v38 M86 78.5v25 M90 63v56 M94 73.5v35 M98 63.5v55 M102 59v64 M106 70v42 M110 47.5v87 M114 67v48 M118 52.5v77 M122 52v78 M126 65.5v51 M130 43v96 M134 67v48 M138 52.5v77 M142 57v68 M146 68v46 M150 53v76 M154 73.5v35 M158 63v56 M162 69v44 M166 74.5v33 M170 63.5v55 M174 76v30 M178 61v60 M182 66v50 M186 69.5v43 M190 60.5v61 M194 78.5v25 M198 74v34 M202 82v18 M206 84.5v13 M210 83v16 M214 86v10 M218 80.5v21 M222 81.5v19 M226 78v26 M230 68.5v45 M234 76v30 M238 55v72 M242 64v54 M246 55.5v71 M250 41v100 M254 63v56 M258 32.5v117 M262 57v68 M266 49.5v83 M270 46.5v89 M274 68.5v45 M278 51v80 M282 71v40 M286 66v50 M290 65.5v51 M294 76v30 M298 62v58 M302 75.5v31 M306 68.5v45 M310 70v42 M314 78.5v25 M318 72.5v37 M322 83v16 M326 82v18 M330 85v12 M334 87.5v7 M338 87.5v7 M342 88.5v5 M346 88.5v5 M350 89v4 M354 89v4 M358 89v4 M362 89v4 M366 89v4 M370 89v4"/></g></g>
-                </svg>
-                <small class="demo-note">Illustrated walkthrough</small>
-              </div>
-              <img class="demo-poster" src="demo-receptionist.webp" width="768" height="432" loading="eager" fetchpriority="high" decoding="async" alt="Illustration of a receptionist agent connecting a phone call to calendar and CRM updates.">
-              <video muted loop playsinline preload="none" aria-label="AI Receptionist Agent illustrated walkthrough" hidden></video>
-              <noscript><a class="demo-play" href="demo-receptionist.mp4">Play walkthrough</a></noscript>
-            </div>
-            <ol class="signal-flow" aria-label="Receptionist workflow"><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-phone"></use></svg>Call</li><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-mark"></use></svg>Voice agent</li><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-calendar"></use></svg>Calendar + CRM</li></ol>
-          </figure>
-        </div>
-        <ul class="proof-strip"><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-layers"></use></svg><span><strong>10+</strong> live deployments</span></li><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-cube"></use></svg><span>Published on <strong>PyPI</strong></span></li><li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-network"></use></svg><span>Voice · RAG · Automation</span></li></ul>
-      </div>
-    </section>
-    <noscript><p class="container no-js">Explore the projects below and use the email links to get in touch.</p></noscript>
-    <section class="section" id="services" aria-labelledby="services-title">
-      <div class="container">
-        <div class="section-heading reveal"><h2 id="services-title" data-label="01 / services">What I can build for you</h2></div>
-        <div class="service-grid">
-          <article class="service-card reveal" data-reveal><span class="service-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-phone"></use></svg></span><h3>Voice AI agents</h3><p>Phone agents that answer calls, collect details, check availability and book appointments, then write the result to your calendar, CRM or database.</p><p class="typical"><strong>Typical use:</strong> clinics, home services, salons, front desks.</p></article>
-          <article class="service-card reveal" data-reveal><span class="service-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-doc"></use></svg></span><h3>Document Q&amp;A (RAG)</h3><p>Chat over your PDFs, contracts or knowledge base. Answers cite the exact document and page, and the system says so when it does not know.</p><p class="typical"><strong>Typical use:</strong> support teams, legal and ops, internal knowledge bases.</p></article>
-          <article class="service-card reveal" data-reveal><span class="service-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-network"></use></svg></span><h3>AI workflow automation</h3><p>Connect your tools with n8n, Python and APIs, and let an LLM handle the messy steps: reading emails, classifying requests, filling sheets, triggering actions.</p><p class="typical"><strong>Typical use:</strong> lead capture, document processing, reporting.</p></article>
-        </div>
-      </div>
-    </section>
 
-    <div class="wave-divider" data-loop aria-hidden="true"><div class="divider-signal"><svg viewBox="0 0 1440 24" width="1440" height="24" preserveAspectRatio="none" focusable="false"><use href="#section-wave"></use></svg></div></div>
-    <section class="section" id="projects" aria-labelledby="projects-title">
-      <div class="container">
-        <div class="section-heading reveal"><h2 id="projects-title" data-label="02 / work">Selected work</h2></div>
-        <div class="project-grid">
-          <article class="project-card reveal flagship">
-            <span class="tag">Voice AI</span>
-            <h3>AI Receptionist Agent</h3>
-            <figure class="media-slot" data-demo="receptionist" data-video="demo-receptionist.mp4">
-              <div class="media-fallback">
-                <svg aria-hidden="true" viewBox="0 0 420 100" width="100%" height="100" fill="none">
-                  <g stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                    <path opacity=".45" stroke-dasharray="3 5" d="M114 50h42m108 0h42"/>
-                    <rect x="23" y="22" width="88" height="56" rx="10"/>
-                    <path d="M45 48v4m6-11v18m6-22v26m6-19v12m6-22v32m6-26v20m6-16v12m6-8v4"/>
-                    <rect x="162" y="22" width="96" height="56" rx="10"/>
-                    <rect x="195" y="38" width="30" height="25" rx="3"/>
-                    <path d="M195 45h30m-24-11v8m17-8v8m-16 11 4 4 9-9"/>
-                    <rect x="310" y="22" width="88" height="56" rx="10"/>
-                    <path d="M340 37h27v27h-27zM346 44h14m-14 6h14m-14 6h8"/>
-                  </g>
-                </svg>
-                <small>Illustrated walkthrough</small>
-              </div>
-              <img class="demo-poster" src="demo-receptionist.webp" width="768" height="432" loading="lazy" decoding="async" alt="Illustration of a receptionist agent connecting a phone call to calendar and CRM updates.">
-              <video muted loop playsinline preload="none" aria-label="AI Receptionist Agent illustrated walkthrough" hidden></video>
-              <noscript><a class="demo-play" href="demo-receptionist.mp4">Play walkthrough</a></noscript>
-            </figure>
-            <p class="problem"><strong>Problem</strong> Front desks need to confirm booking details accurately over the phone.</p>
-            <p class="description"><strong>What it does</strong> Confirms or reschedules appointments, asks whether an ambiguous time is AM or PM, and updates Google Calendar and HubSpot during the call.</p>
-            <p class="proof"><strong>Proof</strong> Questions about past calls return answers with citations to the indexed transcripts.</p>
-            <ul class="chips" aria-label="Technology stack"><li>LiveKit Agents</li><li>Deepgram</li><li>Groq</li><li>ElevenLabs</li><li>Google Calendar</li><li>HubSpot</li></ul>
-            <div class="project-actions">
-              <button type="button" data-watch aria-label="Watch demo of AI Receptionist Agent" hidden>Watch demo</button>
-              <a href="https://github.com/Iramfatima12/ai-receptionist-agent" aria-label="Code on GitHub for AI Receptionist Agent">Code on GitHub</a>
-            </div>
-          </article>
-          <article class="project-card reveal flagship">
-            <span class="tag">Voice AI · Automation</span>
-            <h3>HVAC Voice Agent</h3>
-            <figure class="media-slot" data-demo="hvac" data-video="demo-hvac.mp4">
-              <div class="media-fallback">
-                <svg aria-hidden="true" viewBox="0 0 420 100" width="100%" height="100" fill="none">
-                  <g stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                    <path opacity=".45" stroke-dasharray="3 5" d="M114 50h42m108 0h42"/>
-                    <rect x="23" y="22" width="88" height="56" rx="10"/>
-                    <path d="M55 37h7l3 8-5 3a20 20 0 0 0 9 9l4-5 8 4v6c0 3-4 4-7 3-12-3-23-15-23-24 0-2 2-4 4-4z"/>
-                    <rect x="162" y="22" width="96" height="56" rx="10"/>
-                    <rect x="192" y="36" width="36" height="27" rx="2"/>
-                    <path d="M192 43h36m-27 0v20m5-14h15m-15 7h10"/>
-                    <rect x="310" y="22" width="88" height="56" rx="10"/>
-                    <rect x="337" y="39" width="33" height="23" rx="3"/>
-                    <path d="m338 41 15.5 12 15.5-12"/>
-                  </g>
-                </svg>
-                <small>Illustrated walkthrough</small>
-              </div>
-              <img class="demo-poster" src="demo-hvac.webp" width="768" height="432" loading="lazy" decoding="async" alt="Illustration of the HVAC voice agent turning an inbound service call into a booking and confirmation.">
-              <video muted loop playsinline preload="none" aria-label="HVAC Voice Agent illustrated walkthrough" hidden></video>
-              <noscript><a class="demo-play" href="demo-hvac.mp4">Play walkthrough</a></noscript>
-            </figure>
-            <p class="problem"><strong>Problem</strong> Scheduling a service visit requires customer details and an available technician.</p>
-            <p class="description"><strong>What it does</strong> Answers inbound questions, collects the caller’s details, checks technician availability, books the visit and emails a confirmation.</p>
-            <p class="proof"><strong>Proof</strong> Staff can manage the resulting bookings in a React dashboard.</p>
-            <ul class="chips" aria-label="Technology stack"><li>Vapi</li><li>GPT-4o mini</li><li>FastAPI</li><li>Supabase/PostgreSQL</li><li>Resend</li><li>React</li></ul>
-            <div class="project-actions">
-              <button type="button" data-watch aria-label="Watch demo of HVAC Voice Agent" hidden>Watch demo</button>
-              <a href="https://github.com/Iramfatima12/HVAC-Voice-Agent" aria-label="Code on GitHub for HVAC Voice Agent">Code on GitHub</a>
-            </div>
-          </article>
-          <article class="project-card reveal">
-            <span class="tag">Document Q&amp;A</span>
-            <h3>AI Contract Analyst</h3>
-            <figure class="media-slot" data-demo="contract-analyst" data-video="demo-contract-analyst.mp4">
-              <img class="demo-poster" src="demo-contract-analyst.webp" width="768" height="432" loading="lazy" decoding="async" alt="A highlighted clause in the CUAD contract collection.">
-              <video muted loop playsinline preload="none" aria-label="AI Contract Analyst illustrated walkthrough" hidden></video>
-              <noscript><a class="demo-play" href="demo-contract-analyst.mp4" aria-label="Play walkthrough of AI Contract Analyst">Play walkthrough</a></noscript>
-            </figure>
-            <p class="problem"><strong>Problem</strong> Reviewing a clause across contracts means locating the passage behind each answer.</p>
-            <p class="description"><strong>What it does</strong> Searches multiple contracts by keyword and meaning, combines the results, and remembers the context of follow-up questions.</p>
-            <p class="proof"><strong>Proof</strong> Tested on 510 SEC-filed CUAD contracts. Every answer cites its source document.</p>
-            <ul class="chips" aria-label="Technology stack"><li>LlamaIndex</li><li>ChromaDB</li><li>OpenAI embeddings</li><li>Groq</li><li>FastAPI</li><li>React</li></ul>
-            <div class="project-actions"><button type="button" data-watch aria-label="Watch demo of AI Contract Analyst" hidden>Watch demo</button><a href="https://github.com/Iramfatima12/ai-contract-analyst" aria-label="Code on GitHub for AI Contract Analyst">Code on GitHub</a></div>
-          </article>
-          <article class="project-card reveal">
-            <span class="tag">Multi-tenant RAG</span>
-            <h3>RAG Document Q&amp;A System</h3>
-            <figure class="media-slot" data-demo="document-qa" data-video="demo-document-qa.mp4">
-              <img class="demo-poster" src="demo-document-qa.webp" width="768" height="432" loading="lazy" decoding="async" alt="PDF, DOCX and TXT documents enter the ingestion queue.">
-              <video muted loop playsinline preload="none" aria-label="RAG Document Q&amp;A System illustrated walkthrough" hidden></video>
-              <noscript><a class="demo-play" href="demo-document-qa.mp4" aria-label="Play walkthrough of RAG Document Q&amp;A System">Play walkthrough</a></noscript>
-            </figure>
-            <p class="problem"><strong>Problem</strong> Teams need answers they can check against their own document collections.</p>
-            <p class="description"><strong>What it does</strong> Accepts PDF, DOCX and TXT uploads, combines keyword and semantic search, and reranks passages before answering.</p>
-            <p class="proof"><strong>Proof</strong> Answers cite the document name and page. JWT authentication separates tenants.</p>
-            <ul class="chips" aria-label="Technology stack"><li>FastAPI</li><li>Qdrant</li><li>bge-m3</li><li>Celery</li><li>Redis</li><li>Groq</li></ul>
-            <div class="project-actions"><button type="button" data-watch aria-label="Watch demo of RAG Document Q&amp;A System" hidden>Watch demo</button><span class="todo">TODO: Confirm GitHub repository</span></div>
-            <!-- TODO: Confirm https://github.com/Iramfatima12/RAG-Document-Q-A-System before adding the Code on GitHub link. -->
-          </article>
-          <article class="project-card reveal">
-            <span class="tag">Offline voice · RAG</span>
-            <h3>Offline Voice Sales Assistant</h3>
-            <figure class="media-slot" data-demo="offline-sales" data-video="demo-offline-sales.mp4">
-              <img class="demo-poster" src="demo-offline-sales.webp" width="768" height="432" loading="lazy" decoding="async" alt="A spoken catalogue question passes through local speech recognition.">
-              <video muted loop playsinline preload="none" aria-label="Offline Voice Sales Assistant illustrated walkthrough" hidden></video>
-              <noscript><a class="demo-play" href="demo-offline-sales.mp4" aria-label="Play walkthrough of Offline Voice Sales Assistant">Play walkthrough</a></noscript>
-            </figure>
-            <p class="problem"><strong>Problem</strong> Sales staff need to answer catalogue questions without an internet connection.</p>
-            <p class="description"><strong>What it does</strong> Looks up spoken questions in an Excel catalogue, replies by voice, and flags uncertainty. Staff can refresh the catalogue from the interface without downtime.</p>
-            <p class="proof"><strong>Proof</strong> Runs fully offline on a CPU with 8 GB of RAM.</p>
-            <ul class="chips" aria-label="Technology stack"><li>faster-whisper</li><li>Silero VAD</li><li>FAISS</li><li>Qwen2.5-3B</li><li>llama.cpp</li><li>Piper TTS</li></ul>
-            <div class="project-actions"><button type="button" data-watch aria-label="Watch demo of Offline Voice Sales Assistant" hidden>Watch demo</button><a href="https://github.com/Iramfatima12/ai-sales-assistant" aria-label="Code on GitHub for Offline Voice Sales Assistant">Code on GitHub</a></div>
-          </article>
-          <article class="project-card reveal">
-            <span class="tag">Open-source ML</span>
-            <h3>ModelScout</h3>
-            <figure class="media-slot" data-demo="modelscout" data-video="demo-modelscout.mp4">
-              <img class="demo-poster" src="demo-modelscout.webp" width="768" height="432" loading="lazy" decoding="async" alt="Task choices for tabular data, time series, NLP and computer vision.">
-              <video muted loop playsinline preload="none" aria-label="ModelScout illustrated walkthrough" hidden></video>
-              <noscript><a class="demo-play" href="demo-modelscout.mp4" aria-label="Play walkthrough of ModelScout">Play walkthrough</a></noscript>
-            </figure>
-            <p class="problem"><strong>Problem</strong> Comparing models requires consistent training and evaluation across candidates.</p>
-            <p class="description"><strong>What it does</strong> Trains 20+ models across tabular, time-series, NLP and computer-vision tasks. Compares results with 5-fold cross-validation, confidence intervals and paired t-tests.</p>
-            <p class="proof"><strong>Proof</strong> Published on PyPI. Install with <code>pip install modelscout-ai</code>.</p>
-            <ul class="chips" aria-label="Package and evaluation methods"><li>modelscout-ai</li><li>Cross-validation</li><li>Paired t-tests</li></ul>
-            <div class="project-actions"><button type="button" data-watch aria-label="Watch demo of ModelScout" hidden>Watch demo</button><a href="https://github.com/Iramfatima12/ModelScout" aria-label="Code on GitHub for ModelScout">Code on GitHub</a><a href="https://pypi.org/project/modelscout-ai">View on PyPI</a></div>
-          </article>
-          <article class="project-card reveal">
-            <span class="tag">Workflow automation</span>
-            <h3>Google Sheets MCP Server</h3>
-            <figure class="media-slot" data-demo="sheets-mcp" data-video="demo-sheets-mcp.mp4">
-              <img class="demo-poster" src="demo-sheets-mcp.webp" width="768" height="432" loading="lazy" decoding="async" alt="A request travels from Claude Desktop to the Google Sheets MCP server.">
-              <video muted loop playsinline preload="none" aria-label="Google Sheets MCP Server illustrated walkthrough" hidden></video>
-              <noscript><a class="demo-play" href="demo-sheets-mcp.mp4" aria-label="Play walkthrough of Google Sheets MCP Server">Play walkthrough</a></noscript>
-            </figure>
-            <p class="problem"><strong>Problem</strong> Looking up and updating spreadsheet data takes users out of their chat workflow.</p>
-            <p class="description"><strong>What it does</strong> Connects Claude Desktop to Google Sheets through Model Context Protocol tools that read and write sheet data.</p>
-            <p class="proof"><strong>Proof</strong> Natural-language requests can query and update a live Google Sheet.</p>
-            <ul class="chips" aria-label="Technology stack"><li>Python</li><li>MCP</li><li>Google Sheets API</li><li>OAuth</li></ul>
-            <div class="project-actions"><button type="button" data-watch aria-label="Watch demo of Google Sheets MCP Server" hidden>Watch demo</button></div>
-          </article>
-          <!-- Future MCP card 1. Fill all TODOs and uncomment when ready.
-          <article class="project-card reveal">
-            <span class="tag">MCP automation</span><h3>TODO: Project title</h3>
-            <p class="problem"><strong>Problem</strong> TODO: Business need.</p>
-            <p class="description"><strong>What it does</strong> TODO: Workflow.</p>
-            <p class="proof"><strong>Proof</strong> TODO: Verified result.</p>
-            <ul class="chips" aria-label="Technology stack"><li>TODO: Stack</li></ul>
-            <div class="project-actions"><a href="TODO">Code on GitHub</a></div>
-          </article>
-          -->
-          <!-- Future MCP card 2. Fill all TODOs and uncomment when ready.
-          <article class="project-card reveal">
-            <span class="tag">MCP automation</span><h3>TODO: Project title</h3>
-            <p class="problem"><strong>Problem</strong> TODO: Business need.</p>
-            <p class="description"><strong>What it does</strong> TODO: Workflow.</p>
-            <p class="proof"><strong>Proof</strong> TODO: Verified result.</p>
-            <ul class="chips" aria-label="Technology stack"><li>TODO: Stack</li></ul>
-            <div class="project-actions"><a href="TODO">Code on GitHub</a></div>
-          </article>
-          -->
-          <!-- Future n8n card 1. Fill all TODOs and uncomment when ready.
-          <article class="project-card reveal">
-            <span class="tag">Workflow automation</span><h3>TODO: Project title</h3>
-            <p class="problem"><strong>Problem</strong> TODO: Business need.</p>
-            <p class="description"><strong>What it does</strong> TODO: Workflow.</p>
-            <p class="proof"><strong>Proof</strong> TODO: Verified result.</p>
-            <ul class="chips" aria-label="Technology stack"><li>n8n</li></ul>
-            <div class="project-actions"><a href="TODO">Code on GitHub</a></div>
-          </article>
-          -->
-          <!-- Future n8n card 2. Fill all TODOs and uncomment when ready.
-          <article class="project-card reveal">
-            <span class="tag">Workflow automation</span><h3>TODO: Project title</h3>
-            <p class="problem"><strong>Problem</strong> TODO: Business need.</p>
-            <p class="description"><strong>What it does</strong> TODO: Workflow.</p>
-            <p class="proof"><strong>Proof</strong> TODO: Verified result.</p>
-            <ul class="chips" aria-label="Technology stack"><li>n8n</li></ul>
-            <div class="project-actions"><a href="TODO">Code on GitHub</a></div>
-          </article>
-          -->
-        </div>
-      </div>
-    </section>
-    <section class="section" id="applied-ml" aria-labelledby="applied-title">
-      <div class="container">
-        <div class="section-heading reveal"><h2 id="applied-title" data-label="03 / applied ML">Also built: applied ML and medical AI</h2></div>
-        <p>Earlier work that shows my deep-learning foundations.</p>
-        <details class="applied-details">
-          <summary>Explore applied ML projects</summary>
-          <ul class="applied-list">
-            <li>
-              <h3>SmartLife AI</h3>
-              <figure class="media-slot" data-demo="smartlife" data-video="demo-smartlife.mp4">
-                <img class="demo-poster" src="demo-smartlife.webp" width="768" height="432" loading="lazy" decoding="async" alt="Two LSTM layers classify sequences across 17 activity classes.">
-                <video muted loop playsinline preload="none" aria-label="SmartLife AI illustrated walkthrough" hidden></video>
-                <noscript><a class="demo-play" href="demo-smartlife.mp4" aria-label="Play walkthrough of SmartLife AI">Play walkthrough</a></noscript>
-              </figure>
-              <p>Earned a final year project Distinction. A stacked LSTM reached 87.3% accuracy across 17 activity classes.</p>
-              <div class="applied-actions"><button type="button" data-watch aria-label="Watch demo of SmartLife AI" hidden>Watch demo</button><a href="https://huggingface.co/spaces/smartlife-team/smart-life-ai" aria-label="Live demo of SmartLife AI">Live demo</a></div>
-            </li>
-            <li>
-              <h3>Brain Tumor Detection</h3>
-              <figure class="media-slot" data-demo="brain-tumor" data-video="demo-brain-tumor.mp4">
-                <img class="demo-poster" src="demo-brain-tumor.webp" width="768" height="432" loading="lazy" decoding="async" alt="ResNet18 is adapted for brain tumor detection through transfer learning.">
-                <video muted loop playsinline preload="none" aria-label="Brain Tumor Detection illustrated walkthrough" hidden></video>
-                <noscript><a class="demo-play" href="demo-brain-tumor.mp4" aria-label="Play walkthrough of Brain Tumor Detection">Play walkthrough</a></noscript>
-              </figure>
-              <p>ResNet18 transfer learning reached 94.1% test accuracy, with a live REST API on Railway.</p>
-              <div class="applied-actions"><button type="button" data-watch aria-label="Watch demo of Brain Tumor Detection" hidden>Watch demo</button><span class="todo">TODO: Add API or repo link</span></div>
-            </li>
-            <li>
-              <h3>Pneumonia Detection</h3>
-              <figure class="media-slot" data-demo="pneumonia" data-video="demo-pneumonia.mp4">
-                <img class="demo-poster" src="demo-pneumonia.webp" width="768" height="432" loading="lazy" decoding="async" alt="An EfficientNet training collection of more than 5,800 chest X-rays.">
-                <video muted loop playsinline preload="none" aria-label="Pneumonia Detection illustrated walkthrough" hidden></video>
-                <noscript><a class="demo-play" href="demo-pneumonia.mp4" aria-label="Play walkthrough of Pneumonia Detection">Play walkthrough</a></noscript>
-              </figure>
-              <p>EfficientNet achieved 94% accuracy and 97% recall on a chest X-ray dataset, with Grad-CAM explanations.</p>
-              <div class="applied-actions"><button type="button" data-watch aria-label="Watch demo of Pneumonia Detection" hidden>Watch demo</button><span class="todo">TODO: Add app or repo link</span></div>
-            </li>
-            <li>
-              <h3>Streamlit Docs Assistant</h3>
-              <figure class="media-slot" data-demo="streamlit-docs" data-video="demo-streamlit-docs.mp4">
-                <img class="demo-poster" src="demo-streamlit-docs.webp" width="768" height="432" loading="lazy" decoding="async" alt="A collection of 273 Streamlit documentation pages.">
-                <video muted loop playsinline preload="none" aria-label="Streamlit Docs Assistant illustrated walkthrough" hidden></video>
-                <noscript><a class="demo-play" href="demo-streamlit-docs.mp4" aria-label="Play walkthrough of Streamlit Docs Assistant">Play walkthrough</a></noscript>
-              </figure>
-              <p>Answers questions across 273 pages of Streamlit documentation and cites the source.</p>
-              <div class="applied-actions"><button type="button" data-watch aria-label="Watch demo of Streamlit Docs Assistant" hidden>Watch demo</button><a href="https://app-docs-assistant-auahwgxpcs2kfbqesyftx2.streamlit.app/" aria-label="Live demo of Streamlit Docs Assistant">Live demo</a></div>
-            </li>
-            <li>
-              <h3>Medical AI Assistant</h3>
-              <figure class="media-slot" data-demo="medical-assistant" data-video="demo-medical-assistant.mp4">
-                <img class="demo-poster" src="demo-medical-assistant.webp" width="768" height="432" loading="lazy" decoding="async" alt="A question passes to Groq, which returns a chatbot reply.">
-                <video muted loop playsinline preload="none" aria-label="Medical AI Assistant illustrated walkthrough" hidden></video>
-                <noscript><a class="demo-play" href="demo-medical-assistant.mp4" aria-label="Play walkthrough of Medical AI Assistant">Play walkthrough</a></noscript>
-              </figure>
-              <p>A Groq-based chatbot that includes safety disclaimers.</p>
-              <div class="applied-actions"><button type="button" data-watch aria-label="Watch demo of Medical AI Assistant" hidden>Watch demo</button><span class="todo">TODO: Add app or repo link</span></div>
-            </li>
+          <div class="hero-links" aria-label="External profiles and package">
+            <a href="https://www.linkedin.com/in/iram-fatima-155655260" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <span class="sep" aria-hidden="true">/</span>
+            <a href="https://github.com/Iramfatima12" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <span class="sep" aria-hidden="true">/</span>
+            <a href="https://pypi.org/project/modelscout-ai" target="_blank" rel="noopener noreferrer" class="mono-link">pip install modelscout-ai</a>
+          </div>
+
+          <ul class="proof-strip" aria-label="Key milestones">
+            <li>10+ live deployments</li>
+            <li>Published on PyPI</li>
+            <li>Voice &middot; RAG &middot; Automation</li>
           </ul>
-        </details>
-        <p class="experiments-link"><a href="https://github.com/Iramfatima12">More small experiments are on my GitHub.</a></p>
+        </div>
+
+        <div class="hero-media">
+          <div class="demo-frame demo-frame-hero">
+            <img
+              src="assets/demo-receptionist.jpg"
+              alt="Architecture overview of the AI Receptionist Agent confirming and rescheduling appointments on Google Calendar and HubSpot"
+              width="1280"
+              height="720"
+              style="width:100%;height:auto;display:block;border-radius:inherit;"
+            >
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="section" id="process" aria-labelledby="process-title">
-      <div class="container"><div class="section-heading reveal"><h2 id="process-title" data-label="04 / process">How a project runs</h2></div>
-        <ol class="steps">
-          <li class="reveal" data-reveal><span class="step-count" aria-hidden="true">01</span><p><strong>Call or message:</strong> you describe the problem, I ask the right questions.</p></li>
-          <li class="reveal" data-reveal><span class="step-count" aria-hidden="true">02</span><p><strong>Scope and quote:</strong> a written scope, timeline and fixed price before I start.</p></li>
-          <li class="reveal" data-reveal><span class="step-count" aria-hidden="true">03</span><p><strong>Build and demo:</strong> working versions shown early, so you can correct direction.</p></li>
-          <li class="reveal" data-reveal><span class="step-count" aria-hidden="true">04</span><p><strong>Handover:</strong> deployed system, README, and a short walkthrough.</p></li>
-        </ol>
-        <div class="logistics"><p><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-clock"></use></svg><span><strong>Time zone:</strong> Pakistan (PKT, UTC+5). I can overlap with US, UK and Gulf working hours.</span></p><p><strong>Languages:</strong> English, Urdu.</p></div>
+    <!-- 2. WHAT I BUILD -->
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>What I can build for you</h2>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"></path>
+                <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                <line x1="12" y1="19" x2="12" y2="22"></line>
+              </svg>
+            </div>
+            <h3>Voice AI agents</h3>
+            <p>Phone agents that answer calls, collect details, check availability and book appointments, then write the result to your calendar, CRM or database.</p>
+            <p class="typical-use"><strong>Typical use:</strong> clinics, home services, salons, front desks.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="8" y1="13" x2="16" y2="13"></line>
+                <line x1="8" y1="17" x2="13" y2="17"></line>
+              </svg>
+            </div>
+            <h3>Document Q&amp;A (RAG)</h3>
+            <p>Chat over your PDFs, contracts or knowledge base. Answers cite the exact document and page, and the system says so when it does not know.</p>
+            <p class="typical-use"><strong>Typical use:</strong> support teams, legal and ops, internal knowledge bases.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="6" height="6" rx="1"></rect>
+                <rect x="15" y="3" width="6" height="6" rx="1"></rect>
+                <rect x="9" y="15" width="6" height="6" rx="1"></rect>
+                <path d="M6 9v2a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V9"></path>
+                <line x1="12" y1="13" x2="12" y2="15"></line>
+              </svg>
+            </div>
+            <h3>AI workflow automation</h3>
+            <p>Connect your tools with n8n, Python and APIs, and let an LLM handle the messy steps: reading emails, classifying requests, filling sheets, triggering actions.</p>
+            <p class="typical-use"><strong>Typical use:</strong> lead capture, document processing, reporting.</p>
+          </article>
+        </div>
       </div>
     </section>
-    <div class="wave-divider" data-loop aria-hidden="true"><div class="divider-signal"><svg viewBox="0 0 1440 24" width="1440" height="24" preserveAspectRatio="none" focusable="false"><use href="#section-wave"></use></svg></div></div>
-    <section class="section lined" id="stack" aria-labelledby="stack-title">
-      <div class="container split"><div class="section-heading reveal"><h2 id="stack-title" data-label="05 / stack">Tools I work with</h2></div><dl class="tool-list">
-          <div><dt>Voice</dt><dd>LiveKit Agents, Vapi, Deepgram, ElevenLabs, faster-whisper, Silero VAD, Piper TTS, Twilio</dd></div>
-          <div><dt>LLMs and RAG</dt><dd>LangChain, LangGraph, LlamaIndex, Groq, OpenAI, Qdrant, ChromaDB, FAISS, MCP</dd></div>
-          <div><dt>Backend and deploy</dt><dd>FastAPI, Flask, Docker, Celery, Redis, Supabase/PostgreSQL, Render, Railway</dd></div>
-          <div><dt>Automation</dt><dd>n8n, Google Calendar/Sheets API, HubSpot, REST APIs and webhooks</dd></div>
-          <div><dt>ML</dt><dd>PyTorch, TensorFlow, scikit-learn, XGBoost</dd></div>
-        </dl></div>
+
+    <!-- 3. SELECTED WORK -->
+    <section id="work" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Selected work</h2>
+          <p class="section-intro">Voice AI, cited document search, and business automation systems with public code.</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- 1. AI Receptionist Agent -->
+          <article class="project-card reveal">
+            <div class="demo-frame demo-frame-card">
+              <img
+                src="assets/demo-receptionist.jpg"
+                alt="AI Receptionist Agent architecture diagram"
+                width="1280"
+                height="720"
+                loading="lazy"
+                style="width:100%;height:auto;display:block;border-radius:inherit;"
+              >
+            </div>
+
+            <div class="card-body">
+              <span class="tag">Voice AI</span>
+              <h3>AI Receptionist Agent</h3>
+              <dl class="project-details">
+                <div>
+                  <dt>Problem</dt>
+                  <dd>Front desks lose bookings when calls go unanswered or details are misheard.</dd>
+                </div>
+                <div>
+                  <dt>What it does</dt>
+                  <dd>Answers the call, confirms or reschedules the appointment by voice, asks again when a detail is ambiguous (like a time with no AM/PM), and updates Google Calendar and HubSpot during the call.</dd>
+                </div>
+                <div>
+                  <dt>Proof</dt>
+                  <dd>Indexes call transcripts with hybrid search (bge-m3, Qdrant and BM25 with reciprocal rank fusion) so questions about past calls return cited answers.</dd>
+                </div>
+              </dl>
+              <ul class="chip-list" aria-label="Technology stack">
+                <li>LiveKit</li>
+                <li>Deepgram</li>
+                <li>Groq</li>
+                <li>ElevenLabs</li>
+                <li>Google Calendar</li>
+                <li>HubSpot</li>
+              </ul>
+              <div class="card-actions">
+                <button type="button" class="btn btn-primary btn-sm" data-watch-demo hidden>Watch demo</button>
+                <a href="https://github.com/Iramfatima12/ai-receptionist-agent" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Code on GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. HVAC Voice Agent -->
+          <article class="project-card reveal">
+            <div class="demo-frame demo-frame-card">
+              <img
+                src="assets/demo-hvac.jpg"
+                alt="HVAC Voice Agent and React dashboard architecture diagram"
+                width="1280"
+                height="720"
+                loading="lazy"
+                style="width:100%;height:auto;display:block;border-radius:inherit;"
+              >
+            </div>
+
+            <div class="card-body">
+              <span class="tag">Voice AI &middot; Automation</span>
+              <h3>HVAC Voice Agent</h3>
+              <dl class="project-details">
+                <div>
+                  <dt>Problem</dt>
+                  <dd>Home-service teams miss inbound jobs when technicians are on site and cannot answer calls.</dd>
+                </div>
+                <div>
+                  <dt>What it does</dt>
+                  <dd>Handles inbound calls, answers FAQs, collects customer details, checks technician availability, books the appointment and sends a confirmation email. Staff manage bookings from a React dashboard.</dd>
+                </div>
+                <div>
+                  <dt>Proof</dt>
+                  <dd>Connects voice call handling, PostgreSQL scheduling, Resend email confirmations and a live React booking dashboard.</dd>
+                </div>
+              </dl>
+              <ul class="chip-list" aria-label="Technology stack">
+                <li>Vapi</li>
+                <li>GPT-4o mini</li>
+                <li>FastAPI</li>
+                <li>Supabase</li>
+                <li>Resend</li>
+                <li>React</li>
+              </ul>
+              <div class="card-actions">
+                <button type="button" class="btn btn-primary btn-sm" data-watch-demo hidden>Watch demo</button>
+                <a href="https://github.com/Iramfatima12/HVAC-Voice-Agent" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Code on GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. AI Contract Analyst -->
+          <article class="project-card reveal">
+            <div class="card-body">
+              <span class="tag">Document Q&amp;A &middot; RAG</span>
+              <h3>AI Contract Analyst</h3>
+              <dl class="project-details">
+                <div>
+                  <dt>Problem</dt>
+                  <dd>Checking large sets of legal agreements for specific clauses takes hours of manual reading.</dd>
+                </div>
+                <div>
+                  <dt>What it does</dt>
+                  <dd>Runs multi-document RAG with hybrid retrieval (BM25 and vector search combined via reciprocal rank fusion), keeps conversation memory across follow-ups and serves answers through a React and Tailwind chat UI.</dd>
+                </div>
+                <div>
+                  <dt>Proof</dt>
+                  <dd>Tested on 510 SEC-filed contracts from the CUAD dataset; every answer cites its source document.</dd>
+                </div>
+              </dl>
+              <ul class="chip-list" aria-label="Technology stack">
+                <li>LlamaIndex</li>
+                <li>ChromaDB</li>
+                <li>OpenAI</li>
+                <li>Groq Llama 3.3</li>
+                <li>FastAPI</li>
+                <li>React</li>
+              </ul>
+              <div class="card-actions">
+                <!-- TODO: Add a "Watch demo" link here if you record a walkthrough -->
+                <a href="https://github.com/Iramfatima12/ai-contract-analyst" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Code on GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. RAG Document Q&A System -->
+          <article class="project-card reveal">
+            <div class="card-body">
+              <span class="tag">Multi-tenant RAG</span>
+              <h3>RAG Document Q&amp;A System</h3>
+              <dl class="project-details">
+                <div>
+                  <dt>Problem</dt>
+                  <dd>Teams lose time searching internal PDFs and Word docs where ungrounded chat tools guess.</dd>
+                </div>
+                <div>
+                  <dt>What it does</dt>
+                  <dd>Accepts PDF, DOCX and TXT uploads via async Celery ingestion, runs hybrid BM25 and semantic search with cross-encoder reranking (bge-reranker-v2-m3), caches repeat queries in Redis and isolates users with JWT multi-tenant auth.</dd>
+                </div>
+                <div>
+                  <dt>Proof</dt>
+                  <dd>Returns answers that cite the exact document name and page number.</dd>
+                </div>
+              </dl>
+              <ul class="chip-list" aria-label="Technology stack">
+                <li>FastAPI</li>
+                <li>Qdrant</li>
+                <li>bge-m3</li>
+                <li>Celery</li>
+                <li>Redis</li>
+                <li>Groq Llama 3.3</li>
+              </ul>
+              <div class="card-actions">
+                <!-- TODO: Verify this GitHub repo URL is public and exact -->
+                <a href="https://github.com/Iramfatima12/RAG-Document-Q-A-System" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Code on GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. Offline Voice Sales Assistant -->
+          <article class="project-card reveal">
+            <div class="card-body">
+              <span class="tag">Edge Voice AI &middot; RAG</span>
+              <h3>Offline Voice Sales Assistant</h3>
+              <dl class="project-details">
+                <div>
+                  <dt>Problem</dt>
+                  <dd>Businesses with sensitive product data or limited connectivity cannot rely on cloud voice APIs.</dd>
+                </div>
+                <div>
+                  <dt>What it does</dt>
+                  <dd>Runs a local voice-to-voice assistant over an Excel product catalogue, grounds replies in retrieval, says it is unsure instead of guessing and refreshes the knowledge base from the PyQt5 UI without downtime.</dd>
+                </div>
+                <div>
+                  <dt>Proof</dt>
+                  <dd>Operates fully offline on CPU-only hardware with 8 GB RAM.</dd>
+                </div>
+              </dl>
+              <ul class="chip-list" aria-label="Technology stack">
+                <li>faster-whisper</li>
+                <li>Silero VAD</li>
+                <li>FAISS</li>
+                <li>Qwen2.5-3B</li>
+                <li>Piper TTS</li>
+                <li>LangGraph</li>
+              </ul>
+              <div class="card-actions">
+                <!-- TODO: Add a "Watch demo" link here if you record a walkthrough -->
+                <a href="https://github.com/Iramfatima12/ai-sales-assistant" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Code on GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. ModelScout -->
+          <article class="project-card reveal">
+            <div class="card-body">
+              <span class="tag">Open Source &middot; PyPI</span>
+              <h3>ModelScout</h3>
+              <dl class="project-details">
+                <div>
+                  <dt>Problem</dt>
+                  <dd>Benchmarking candidate ML models across different data types by hand is slow and inconsistent.</dd>
+                </div>
+                <div>
+                  <dt>What it does</dt>
+                  <dd>Runs an autonomous ML agent that trains 20+ models across tabular, time-series, NLP and computer-vision tasks, then evaluates them with 5-fold cross-validation, confidence intervals and paired t-tests.</dd>
+                </div>
+                <div>
+                  <dt>Proof</dt>
+                  <dd>Published on PyPI and installable via <code>pip install modelscout-ai</code>.</dd>
+                </div>
+              </dl>
+              <ul class="chip-list" aria-label="Technology stack">
+                <li>Python</li>
+                <li>PyTorch</li>
+                <li>TensorFlow</li>
+                <li>scikit-learn</li>
+                <li>XGBoost</li>
+                <li>PyPI</li>
+              </ul>
+              <div class="card-actions">
+                <a href="https://pypi.org/project/modelscout-ai" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">View on PyPI</a>
+                <a href="https://github.com/Iramfatima12/ModelScout" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Code on GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 7. Google Sheets MCP Server -->
+          <article class="project-card project-card-wide reveal">
+            <div class="card-body">
+              <span class="tag">Automation &middot; MCP</span>
+              <h3>Google Sheets MCP Server</h3>
+              <dl class="project-details">
+                <div>
+                  <dt>Problem</dt>
+                  <dd>Letting an AI assistant read and update business spreadsheets usually requires manual exports or fragile scripts.</dd>
+                </div>
+                <div>
+                  <dt>What it does</dt>
+                  <dd>Provides a custom Model Context Protocol server with read and write tools so an MCP client such as Claude Desktop queries and updates a live Google Sheet in natural language.</dd>
+                </div>
+                <div>
+                  <dt>Proof</dt>
+                  <dd>Authenticates via OAuth against the Google Sheets API and exposes structured read/write tools to Claude Desktop.</dd>
+                </div>
+              </dl>
+              <ul class="chip-list" aria-label="Technology stack">
+                <li>Python</li>
+                <li>MCP</li>
+                <li>Google Sheets API</li>
+                <li>OAuth</li>
+              </ul>
+              <div class="card-actions">
+                <a href="mailto:iramfatima749@gmail.com?subject=Google%20Sheets%20MCP%20Server%20walkthrough" class="btn btn-secondary btn-sm">Request walkthrough</a>
+              </div>
+            </div>
+          </article>
+
+          <!--
+          ======================================================================
+          TODO: n8n AUTOMATION PROJECT 1 — Uncomment when built and published
+          ======================================================================
+          <article class="project-card reveal">
+            <div class="card-body">
+              <span class="tag">AI Workflow &middot; n8n</span>
+              <h3>TODO: n8n Automation Project 1 Title</h3>
+              <dl class="project-details">
+                <div>
+                  <dt>Problem</dt>
+                  <dd>TODO: One-line business problem this workflow removes.</dd>
+                </div>
+                <div>
+                  <dt>What it does</dt>
+                  <dd>TODO: Describe the trigger, LLM step, and downstream tool actions in present tense.</dd>
+                </div>
+                <div>
+                  <dt>Proof</dt>
+                  <dd>TODO: One verifiable fact about how it runs or what it connects.</dd>
+                </div>
+              </dl>
+              <ul class="chip-list" aria-label="Technology stack">
+                <li>n8n</li>
+                <li>TODO: Tool 2</li>
+                <li>TODO: Tool 3</li>
+                <li>TODO: Tool 4</li>
+              </ul>
+              <div class="card-actions">
+                <a href="TODO_GITHUB_OR_DEMO_URL" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Code on GitHub</a>
+              </div>
+            </div>
+          </article>
+          -->
+
+          <!--
+          ======================================================================
+          TODO: n8n AUTOMATION PROJECT 2 — Uncomment when built and published
+          ======================================================================
+          <article class="project-card reveal">
+            <div class="card-body">
+              <span class="tag">AI Workflow &middot; n8n</span>
+              <h3>TODO: n8n Automation Project 2 Title</h3>
+              <dl class="project-details">
+                <div>
+                  <dt>Problem</dt>
+                  <dd>TODO: One-line business problem this workflow removes.</dd>
+                </div>
+                <div>
+                  <dt>What it does</dt>
+                  <dd>TODO: Describe the trigger, LLM step, and downstream tool actions in present tense.</dd>
+                </div>
+                <div>
+                  <dt>Proof</dt>
+                  <dd>TODO: One verifiable fact about how it runs or what it connects.</dd>
+                </div>
+              </dl>
+              <ul class="chip-list" aria-label="Technology stack">
+                <li>n8n</li>
+                <li>TODO: Tool 2</li>
+                <li>TODO: Tool 3</li>
+                <li>TODO: Tool 4</li>
+              </ul>
+              <div class="card-actions">
+                <a href="TODO_GITHUB_OR_DEMO_URL" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Code on GitHub</a>
+              </div>
+            </div>
+          </article>
+          -->
+        </div>
+      </div>
     </section>
-    <section class="section" id="about" aria-labelledby="about-title">
-      <div class="container split"><div class="section-heading reveal"><h2 id="about-title" data-label="06 / about">About me</h2></div><div class="bio reveal">
-        <!-- TODO: Supply assets/photo.jpg and enable it in site.js. -->
-        <img id="profile-photo" alt="Iram Fatima" width="112" height="112" loading="lazy" hidden>
-        <p>I'm a computer science graduate from UET Lahore. I build AI systems that connect to the tools a business already uses: phone lines, calendars, CRMs, databases and document stores. I care about systems that say "I don't know" instead of guessing, and that cite where an answer came from. My final year project earned a Distinction, and I publish open-source work such as <a href="https://pypi.org/project/modelscout-ai">modelscout-ai</a> on PyPI. I'm currently taking on remote projects from clients worldwide.</p>
-      </div></div>
+
+    <!-- 4. APPLIED ML AND MEDICAL AI (COMPACT SECONDARY PROOF) -->
+    <section id="applied-ml" class="section section-quiet">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Also built: applied ML and medical AI</h2>
+          <p class="section-intro">Earlier work that shows my deep-learning foundations.</p>
+        </div>
+
+        <ul class="secondary-list reveal">
+          <li class="secondary-item">
+            <div class="secondary-main">
+              <h3>SmartLife AI</h3>
+              <p>Final year project (Distinction): stacked LSTM at 87.3% accuracy across 17 activities (prayer-aware features added +9.2%, from 78.1% to 87.3%), Flask + MQTT backend, 1.4 s mean latency; research paper under review.</p>
+            </div>
+            <div class="secondary-links">
+              <a href="https://huggingface.co/spaces/smartlife-team/smart-life-ai" target="_blank" rel="noopener noreferrer">Live demo</a>
+            </div>
+          </li>
+
+          <li class="secondary-item">
+            <div class="secondary-main">
+              <h3>Brain Tumor Detection</h3>
+              <p>ResNet18 transfer learning at 94.1% test accuracy, deployed as a live REST API on Railway.</p>
+            </div>
+            <div class="secondary-links">
+              <a href="https://github.com/Iramfatima12" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </li>
+
+          <li class="secondary-item">
+            <div class="secondary-main">
+              <h3>Pneumonia Detection</h3>
+              <p>EfficientNet trained on 5,800+ chest X-rays at 94% accuracy and 97% recall, with Grad-CAM explanations in a Streamlit app.</p>
+            </div>
+            <div class="secondary-links">
+              <a href="https://github.com/Iramfatima12" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </li>
+
+          <li class="secondary-item">
+            <div class="secondary-main">
+              <h3>Streamlit Docs Assistant</h3>
+              <p>RAG assistant over 273 pages of Streamlit documentation that returns cited sources.</p>
+            </div>
+            <div class="secondary-links">
+              <a href="https://app-docs-assistant-auahwgxpcs2kfbqesyftx2.streamlit.app/" target="_blank" rel="noopener noreferrer">Live demo</a>
+              <a href="https://github.com/Iramfatima12/streamlit-docs-assistant" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </li>
+
+          <li class="secondary-item">
+            <div class="secondary-main">
+              <h3>Medical AI Assistant</h3>
+              <p>Groq-based medical Q&amp;A chatbot built with safety disclaimers.</p>
+            </div>
+            <div class="secondary-links">
+              <a href="https://github.com/Iramfatima12/Medical-chatbot" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </li>
+        </ul>
+
+        <p class="more-experiments reveal">
+          More small experiments are on <a href="https://github.com/Iramfatima12" target="_blank" rel="noopener noreferrer">my GitHub</a>.
+        </p>
+      </div>
     </section>
-    <section class="section contact" id="contact" aria-labelledby="contact-title">
-      <div class="container contact-layout">
-        <div><h2 id="contact-title" data-label="07 / contact">Have a project in mind?</h2><p>Tell me what you want to automate. I'll reply with questions and a rough plan.</p></div>
-        <div class="contact-actions"><a class="button primary" data-loop href="mailto:iramfatima749@gmail.com?subject=Project%20inquiry"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-mail"></use></svg> Email me<svg class="icon action-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a><div class="social"><a href="https://www.linkedin.com/in/iram-fatima-155655260">LinkedIn</a><a href="https://github.com/Iramfatima12">GitHub</a><a href="https://pypi.org/project/modelscout-ai">PyPI</a></div></div>
-        <p class="engagement"><span class="availability-dot" aria-hidden="true"></span>Open to remote contracts, fixed-price projects and part-time engagements.</p>
+
+    <!-- 5. HOW I WORK -->
+    <section id="process" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>How a project runs</h2>
+        </div>
+
+        <ol class="process-grid">
+          <li class="process-step reveal">
+            <span class="step-num" aria-hidden="true">01</span>
+            <p><strong>Call or message:</strong> you describe the problem, I ask the right questions.</p>
+          </li>
+          <li class="process-step reveal">
+            <span class="step-num" aria-hidden="true">02</span>
+            <p><strong>Scope and quote:</strong> a written scope, timeline and fixed price before I start.</p>
+          </li>
+          <li class="process-step reveal">
+            <span class="step-num" aria-hidden="true">03</span>
+            <p><strong>Build and demo:</strong> working versions shown early, so you can correct direction.</p>
+          </li>
+          <li class="process-step reveal">
+            <span class="step-num" aria-hidden="true">04</span>
+            <p><strong>Handover:</strong> deployed system, README, and a short walkthrough.</p>
+          </li>
+        </ol>
+
+        <div class="info-row reveal" aria-label="Working logistics">
+          <p><strong>Time zone:</strong> Pakistan (PKT, UTC+5). I can overlap with US, UK and Gulf working hours.</p>
+          <p><strong>Languages:</strong> English, Urdu.</p>
+          <p><strong>Payment:</strong> Wise, Payoneer, or international bank transfer.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. STACK -->
+    <section id="stack" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Tools I work with</h2>
+        </div>
+
+        <dl class="stack-list reveal">
+          <div class="stack-row">
+            <dt>Voice</dt>
+            <dd>LiveKit Agents, Vapi, Deepgram, ElevenLabs, faster-whisper, Silero VAD, Piper TTS, Twilio</dd>
+          </div>
+          <div class="stack-row">
+            <dt>LLMs and RAG</dt>
+            <dd>LangChain, LangGraph, LlamaIndex, Groq, OpenAI, Qdrant, ChromaDB, FAISS, MCP</dd>
+          </div>
+          <div class="stack-row">
+            <dt>Backend and deploy</dt>
+            <dd>FastAPI, Flask, Docker, Celery, Redis, Supabase/PostgreSQL, Render, Railway</dd>
+          </div>
+          <div class="stack-row">
+            <dt>Automation</dt>
+            <dd>n8n, Google Calendar/Sheets API, HubSpot, REST APIs and webhooks</dd>
+          </div>
+          <div class="stack-row">
+            <dt>ML</dt>
+            <dd>PyTorch, TensorFlow, scikit-learn, XGBoost</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- 7. ABOUT -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>About me</h2>
+        </div>
+
+        <div class="about-layout reveal">
+          <!-- TODO: Add assets/photo.jpg (square headshot, e.g. 320x320 WebP or JPG). Hidden automatically while missing. -->
+          <div class="about-photo-wrap" data-optional-photo hidden>
+            <img
+              src="assets/photo.jpg"
+              alt="Iram Fatima, AI Automation Engineer"
+              width="144"
+              height="144"
+              loading="lazy"
+              class="about-photo"
+            >
+          </div>
+
+          <div class="about-copy">
+            <p>I'm a computer science graduate from UET Lahore. I build AI systems that connect to the tools a business already uses: phone lines, calendars, CRMs, databases and document stores. I care about systems that say "I don't know" instead of guessing, and that cite where an answer came from. My final year project earned a Distinction, and I publish open-source work such as <a href="https://pypi.org/project/modelscout-ai" target="_blank" rel="noopener noreferrer" class="mono-link">modelscout-ai</a> on PyPI. I'm currently taking on remote projects from clients worldwide.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. CONTACT -->
+    <section id="contact" class="section contact-section">
+      <div class="container contact-inner reveal">
+        <h2>Have a project in mind?</h2>
+        <p class="contact-lead">Tell me what you want to automate. I'll reply with questions and a rough plan within 12 hours.</p>
+
+        <div class="contact-cta">
+          <a href="mailto:iramfatima749@gmail.com?subject=Project%20inquiry" class="btn btn-primary btn-lg">Email me</a>
+        </div>
+
+        <ul class="contact-links" aria-label="Direct links">
+          <li><a href="https://www.linkedin.com/in/iram-fatima-155655260" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="https://github.com/Iramfatima12" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="https://pypi.org/project/modelscout-ai" target="_blank" rel="noopener noreferrer">PyPI</a></li>
+        </ul>
+
+        <p class="contact-note">Open to remote contracts, fixed-price projects and part-time engagements.</p>
       </div>
     </section>
   </main>
-  <footer><div class="container footer-inner"><a class="brand" href="#top"><span class="brand-mark"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-mark"></use></svg></span>Iram Fatima</a><span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-pin"></use></svg> Lahore, Pakistan</span></div></footer>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Iram Fatima &middot; AI Automation Engineer &middot; Lahore, Pakistan</p>
+      <p class="footer-mono"><a href="https://pypi.org/project/modelscout-ai" target="_blank" rel="noopener noreferrer">pip install modelscout-ai</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
 </body>
 </html>
-
